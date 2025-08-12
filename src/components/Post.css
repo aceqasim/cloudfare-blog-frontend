@@ -1,0 +1,122 @@
+/* Common styles for both list and single post view */
+.post-card {
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 1.5rem;
+    margin: 1rem 0;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* List view specific styles */
+.posts-grid .post-card {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.post-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.post-title {
+    font-size: 1.25rem;
+    margin: 0 0 0.75rem 0;
+    color: #333;
+}
+
+.post-body {
+    color: #666;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.post-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 0.75rem;
+    border-top: 1px solid #eee;
+    margin-top: auto;
+}
+
+.post-id {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+.read-more, .back-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.read-more:hover, .back-button:hover {
+    background: #0056b3;
+    transform: translateY(-1px);
+}
+
+/* Single post view specific styles */
+.post-page {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.single-post .post-title {
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #222;
+}
+
+.single-post .post-body {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 2rem;
+}
+
+.single-post .post-footer {
+    padding-top: 1.5rem;
+    margin-top: 2rem;
+    border-top: 2px solid #f0f0f0;
+}
+
+.back-button {
+    background: #6c757d;
+}
+
+.back-button:hover {
+    background: #5a6268;
+}
+
+/* Loading and error states */
+.loading, .error, .not-found {
+    text-align: center;
+    padding: 2rem;
+    font-size: 1.1rem;
+    color: #666;
+}
+
+.error {
+    color: #dc3545;
+}
+
+/* Grid layout for posts list */
+.posts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 1rem 0;
+    max-width: 1200px;
+    margin: 0 auto;
+}
