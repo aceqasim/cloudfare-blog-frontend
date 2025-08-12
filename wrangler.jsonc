@@ -4,7 +4,7 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "blog-frontend",
+	"name": "cloudflare-pages-demo-react",
 	"main": "worker/index.js",
 	"compatibility_date": "2025-08-10",
 	"assets": {
